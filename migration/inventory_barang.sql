@@ -1,7 +1,6 @@
--- Gunakan database kolaborasi kelompok 3
+CREATE DATABASE IF NOT EXISTS db_collab_kelompok3;
 USE db_collab_kelompok3;
 
--- Buat tabel inventory_barang jika belum ada
 CREATE TABLE IF NOT EXISTS inventory_barang (
     id INT AUTO_INCREMENT PRIMARY KEY,
     kode_barang VARCHAR(30) NOT NULL UNIQUE,
@@ -15,7 +14,6 @@ CREATE TABLE IF NOT EXISTS inventory_barang (
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 );
 
--- Insert data dummy inventory_barang
 INSERT INTO inventory_barang (
     kode_barang,
     nama_barang,
