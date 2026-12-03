@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berita Acara Perubahan Sistem Web - Kelompok 3</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11.5pt;
+            line-height: 1.45;
+            color: #111;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+        }
+        .toolbar {
+            max-width: 210mm;
+            margin: 0 auto 14px auto;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+        .btn-print {
+            background-color: #1a56db;
+            color: #fff;
+            border: none;
+            padding: 10px 18px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .btn-print:hover {
+            background-color: #1644ad;
+        }
+        .page {
+            max-width: 210mm;
+            margin: 0 auto;
+            background: #fff;
+            padding: 20mm 20mm;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+        }
+        .kop-surat {
+            text-align: center;
+            border-bottom: 3px double #000;
+            padding-bottom: 10px;
+            margin-bottom: 16px;
+        }
+        .kop-surat h3 {
+            margin: 0;
+            font-size: 13pt;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .kop-surat p {
+            margin: 3px 0 0 0;
+            font-size: 10pt;
+        }
+        .judul-dokumen {
+            text-align: center;
+            margin: 14px 0 18px 0;
+        }
+        .judul-dokumen h1 {
+            margin: 0;
+            font-size: 13pt;
+            text-decoration: underline;
+            text-transform: uppercase;
+        }
+        .judul-dokumen .nomor {
+            margin-top: 4px;
+            font-size: 11pt;
+        }
+        h2.section-title {
+            font-size: 11.5pt;
+            margin: 18px 0 8px 0;
+            text-transform: uppercase;
+        }
+        p {
+            margin: 6px 0 10px 0;
+            text-align: justify;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 14px;
+            font-size: 10.5pt;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 6px 8px;
+            vertical-align: top;
+            text-align: left;
+        }
+        th {
+            background-color: #eaeaea;
+            font-weight: bold;
+            text-align: center;
+        }
+        .checkbox-group {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 4px 12px;
+        }
+        .checklist-list {
+            list-style: none;
+            padding-left: 0;
+            margin: 6px 0 14px 0;
+        }
+        .checklist-list li {
+            margin-bottom: 4px;
+        }
+        ol.ketentuan {
+            padding-left: 20px;
+            margin: 6px 0 14px 0;
+            text-align: justify;
+        }
+        ol.ketentuan li {
+            margin-bottom: 6px;
+        }
+        table.ttd-table {
+            margin-top: 16px;
+            page-break-inside: avoid;
+        }
+        table.ttd-table td {
+            width: 50%;
+            padding: 10px 12px;
+        }
+        .ttd-space {
+            height: 60px;
+        }
+        @media print {
+            body {
+                background: #fff;
+                padding: 0;
+            }
+            .toolbar {
+                display: none;
+            }
+            .page {
+                box-shadow: none;
+                margin: 0;
+                padding: 12mm 15mm;
+                max-width: 100%;
+            }
+            table, tr, td, th {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="toolbar">
+        <button class="btn-print" onclick="window.print()">Cetak / Simpan PDF</button>
+    </div>
+
+    <div class="page">
+        <div class="kop-surat">
+            <h3>PROYEK KOLABORASI BASIS DATA &amp; PENGEMBANGAN WEB — KELOMPOK 3</h3>
+            <p>Program Studi Sistem Informasi | Repositori: github.com/Oliviaaldisa2/Collaborative_database</p>
+        </div>
+
+        <div class="judul-dokumen">
+            <h1>BERITA ACARA PERUBAHAN SISTEM/PROGRAM BERBASIS WEB</h1>
+            <div class="nomor">Nomor: 001/BA-PERUBAHAN/KLP3/XII/2026</div>
+        </div>
+
+        <p>
+            Pada hari ini, <strong>Kamis</strong>, tanggal <strong>03-12-2026</strong>, bertempat di
+            <strong>Lingkungan Pengembangan Daring / Kampus</strong>, telah dilaksanakan serah terima usulan
+            dan/atau spesifikasi perubahan sistem/program berbasis web dari <strong>Tim Perumus</strong>
+            kepada <strong>Tim Pengembang/Pelaksana</strong>, dengan rincian sebagai berikut.
+        </p>
+
+        <h2 class="section-title">I. IDENTITAS KEGIATAN</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 35%;">Uraian</th>
+                    <th style="width: 65%;">Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Nama sistem/aplikasi</strong></td>
+                    <td>Sistem Informasi Inventory Barang Kolaboratif (Web App &amp; Database <code>db_collab_kelompok3</code>)</td>
+                </tr>
+                <tr>
+                    <td><strong>Modul/fitur yang diubah</strong></td>
+                    <td>Skema Database (<code>migration/inventory_barang.sql</code>), Modul Koneksi (<code>koneksi.php</code>), dan Halaman Daftar Inventory (<code>index.php</code>)</td>
+                </tr>
+                <tr>
+                    <td><strong>Unit pemilik proses/bisnis</strong></td>
+                    <td>Tim Proyek Kelompok 3</td>
+                </tr>
+                <tr>
+                    <td><strong>Versi/lingkungan sistem saat ini</strong></td>
+                    <td>v1.0 — Development / Localhost (XAMPP/Laragon PHP 8.x &amp; MySQL/MariaDB)</td>
+                </tr>
+                <tr>
+                    <td><strong>Tanggal pengajuan perubahan</strong></td>
+                    <td>03 Desember 2026</td>
+                </tr>
+                <tr>
+                    <td><strong>Target pelaksanaan</strong></td>
+                    <td>03 Desember 2026</td>
+                </tr>
+                <tr>
+                    <td><strong>Jenis perubahan</strong></td>
+                    <td>
+                        <div class="checkbox-group">
+                            <div>&#9745; Penambahan fitur</div>
+                            <div>&#9745; Perubahan proses</div>
+                            <div>&#9744; Perbaikan bug</div>
+                            <div>&#9744; UI/UX</div>
+                            <div>&#9744; Keamanan</div>
+                            <div>&#9744; Lainnya: Sinkronisasi skema database</div>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-title">II. LATAR BELAKANG DAN TUJUAN PERUBAHAN</h2>
+        <p>
+            Saat ini pengelolaan struktur database <code>db_collab_kelompok3</code> dilakukan secara lokal dan terpisah
+            oleh masing-masing anggota tim tanpa standar migrasi terpusat maupun antarmuka web untuk memverifikasi isi
+            data secara langsung. Perubahan ini diperlukan untuk menyeragamkan skema tabel <code>inventory_barang</code>
+            beserta data <em>dummy</em> melalui repositori GitHub (<code>Oliviaaldisa2/Collaborative_database</code>) serta
+            menyediakan antarmuka web berbasis PHP (<code>koneksi.php</code> dan <code>index.php</code>) guna mempermudah
+            pengujian, pemantauan stok, dan kolaborasi pengembangan tim.
+        </p>
+
+        <h2 class="section-title">III. RINCIAN PERUBAHAN (BEFORE / AFTER)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 5%;">No.</th>
+                    <th style="width: 20%;">Lokasi / menu / proses</th>
+                    <th style="width: 25%;">BEFORE (kondisi saat ini)</th>
+                    <th style="width: 25%;">AFTER (kondisi yang diharapkan)</th>
+                    <th style="width: 25%;">Kriteria penerimaan / catatan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center;">1</td>
+                    <td>Repositori GitHub (<code>migration/inventory_barang.sql</code>)</td>
+                    <td>Repositori baru diinisialisasi; belum memiliki skrip migrasi tabel inventory dan data awal yang terstandar.</td>
+                    <td>Tersedia file <code>migration/inventory_barang.sql</code> berisi struktur tabel <code>inventory_barang</code> dan 8 baris data <em>dummy</em> pada branch <code>main</code>.</td>
+                    <td>File dapat di-<em>pull</em> seluruh anggota tim dan berhasil diimpor ke phpMyAdmin tanpa error SQL.</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">2</td>
+                    <td>Modul Koneksi Database (<code>koneksi.php</code>)</td>
+                    <td>Belum tersedia skrip penghubung antara aplikasi web PHP dengan database lokal <code>db_collab_kelompok3</code>.</td>
+                    <td>Tersedia file <code>koneksi.php</code> menggunakan <code>mysqli_connect</code> yang mengarah ke database <code>db_collab_kelompok3</code>.</td>
+                    <td>Koneksi ke MySQL lokal berhasil tanpa pesan <em>Access denied</em> atau <em>Unknown database</em>.</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">3</td>
+                    <td>Halaman Tampil Data (<code>index.php</code>)</td>
+                    <td>Pengecekan isi data tabel hanya dapat dilakukan secara manual melalui phpMyAdmin.</td>
+                    <td>Tersedia halaman web <code>index.php</code> yang menampilkan daftar seluruh <code>inventory_barang</code> dalam format tabel HTML yang rapi.</td>
+                    <td>8 baris data <em>dummy</em> (kode, nama, kategori, stok, satuan, harga, lokasi rak, status) tampil akurat di browser (<code>localhost</code>).</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-title">IV. RUANG LINGKUP DAN SPESIFIKASI PERUBAHAN</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 30%;">Aspek</th>
+                    <th style="width: 70%;">Rincian / ketentuan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Fungsi dan alur proses</strong></td>
+                    <td>Pengembang melakukan <em>pull</em> skrip SQL dari GitHub, mengimpor skema ke phpMyAdmin lokal (<code>db_collab_kelompok3</code>), lalu mengakses <code>index.php</code> di browser untuk menampilkan seluruh daftar barang berdasarkan urutan <code>id ASC</code>.</td>
+                </tr>
+                <tr>
+                    <td><strong>Tampilan / UI/UX</strong></td>
+                    <td>Halaman web berbasis HTML/CSS bersih dengan tabel terstruktur yang memuat kolom: No, Kode Barang, Nama Barang, Kategori, Stok, Satuan, Harga Satuan (format Rupiah), Lokasi Rak, dan Status.</td>
+                </tr>
+                <tr>
+                    <td><strong>Data dan basis data</strong></td>
+                    <td>Pembuatan database <code>db_collab_kelompok3</code> dan tabel <code>inventory_barang</code> (kolom: <code>id</code>, <code>kode_barang</code> UNIQUE, <code>nama_barang</code>, <code>kategori</code>, <code>satuan</code>, <code>stok</code>, <code>harga_satuan</code>, <code>lokasi_rak</code>, <code>status</code> ENUM, <code>updated_at</code>) beserta 8 data <em>dummy</em> awal.</td>
+                </tr>
+                <tr>
+                    <td><strong>Integrasi / API</strong></td>
+                    <td>Integrasi <em>version control</em> menggunakan Git &amp; GitHub (<code>https://github.com/Oliviaaldisa2/Collaborative_database</code>) untuk distribusi skrip SQL; koneksi aplikasi ke MySQL lokal menggunakan ekstensi <code>mysqli</code>.</td>
+                </tr>
+                <tr>
+                    <td><strong>Keamanan dan akses</strong></td>
+                    <td>Menerapkan <em>output escaping</em> (<code>htmlspecialchars</code>) saat merender data ke HTML untuk mencegah XSS serta memisahkan folder repositori skema SQL dari folder <em>document root</em> web server (<code>htdocs</code>/<code>www</code>).</td>
+                </tr>
+                <tr>
+                    <td><strong>Di luar ruang lingkup</strong></td>
+                    <td>Fitur tambah/ubah/hapus data (CRUD) melalui form web, sistem autentikasi multi-role, dan deployment ke server hosting publik.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-title">V. DAMPAK, RISIKO, DAN RENCANA PENANGANAN</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 24%;">Aspek</th>
+                    <th style="width: 38%;">Dampak / risiko</th>
+                    <th style="width: 38%;">Mitigasi / penanggung jawab</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Pengguna dan operasional</strong></td>
+                    <td>Anggota tim perlu menyesuaikan alur kerja pembaruan database melalui mekanisme <code>git pull</code> dan impor ulang SQL.</td>
+                    <td>Penyusunan panduan pada <code>README.md</code> di repositori GitHub oleh PIC Database/Repo.</td>
+                </tr>
+                <tr>
+                    <td><strong>Data</strong></td>
+                    <td>Risiko perbedaan struktur kolom antar-perangkat anggota tim atau tertimpanya data uji lokal saat impor ulang.</td>
+                    <td>Menggunakan <code>CREATE TABLE IF NOT EXISTS</code>, menyimpan salinan cadangan <code>.sql</code> sebelum impor ulang, serta mencatat setiap perubahan skema pada folder <code>migration/</code>.</td>
+                </tr>
+                <tr>
+                    <td><strong>Keamanan dan integrasi</strong></td>
+                    <td>Risiko konflik riwayat Git (<em>unrelated histories</em>) atau kesalahan penempatan folder aplikasi di luar <code>htdocs</code>/<code>www</code> yang menyebabkan error 404.</td>
+                    <td>Penyeragaman branch utama ke <code>main</code> dan penempatan file PHP di direktori <em>root</em> web server (<code>C:\xampp\htdocs\</code> atau <code>C:\laragon\www\</code>).</td>
+                </tr>
+                <tr>
+                    <td><strong>Downtime</strong></td>
+                    <td>Tidak ada <em>downtime</em> layanan produksi karena seluruh aktivitas berlangsung di lingkungan pengembangan lokal (<code>localhost</code>).</td>
+                    <td>Pengujian dilakukan secara bertahap oleh masing-masing anggota tim di lingkungan lokal.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-title">VI. RENCANA PELAKSANAAN DAN PENGUJIAN</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 25%;">Tahapan</th>
+                    <th style="width: 35%;">Rencana / hasil yang diharapkan</th>
+                    <th style="width: 22%;">PIC</th>
+                    <th style="width: 18%;">Target tanggal</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Analisis dan klarifikasi</td>
+                    <td>Spesifikasi struktur kolom <code>inventory_barang</code> dan alur repositori GitHub disepakati</td>
+                    <td>Tim Perumus Kelompok 3</td>
+                    <td style="text-align: center;">03-12-2026</td>
+                </tr>
+                <tr>
+                    <td>Pengembangan / konfigurasi</td>
+                    <td>Pembuatan <code>migration/inventory_barang.sql</code>, <em>push</em> ke GitHub, serta pembuatan <code>koneksi.php</code> dan <code>index.php</code></td>
+                    <td>Tim Pengembang Kelompok 3</td>
+                    <td style="text-align: center;">03-12-2026</td>
+                </tr>
+                <tr>
+                    <td>Pengujian internal</td>
+                    <td>Impor SQL di phpMyAdmin berhasil dan akses <code>localhost/.../index.php</code> menampilkan 8 data <em>dummy</em> tanpa error</td>
+                    <td>Tim QA / Pengembang</td>
+                    <td style="text-align: center;">03-12-2026</td>
+                </tr>
+                <tr>
+                    <td>UAT / verifikasi pengguna</td>
+                    <td>Seluruh anggota kelompok berhasil melakukan <code>git pull</code> dan memverifikasi tampilan data di perangkat masing-masing</td>
+                    <td>Perwakilan Kelompok 3</td>
+                    <td style="text-align: center;">03-12-2026</td>
+                </tr>
+                <tr>
+                    <td>Rilis / implementasi</td>
+                    <td>Finalisasi skrip pada branch <code>main</code> GitHub sebagai acuan standar pengembangan modul berikutnya</td>
+                    <td>Koordinator Kelompok 3</td>
+                    <td style="text-align: center;">03-12-2026</td>
+                </tr>
+                <tr>
+                    <td>Pemantauan pasca-rilis</td>
+                    <td>Pemantauan sinkronisasi commit apabila terdapat penambahan tabel relasi baru</td>
+                    <td>Seluruh Anggota Tim</td>
+                    <td style="text-align: center;">Berkelanjutan</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p><strong>Kriteria pengujian minimum:</strong></p>
+        <ul class="checklist-list">
+            <li>&#9745; Fungsi baru/perubahan berjalan sesuai spesifikasi dan kriteria penerimaan.</li>
+            <li>&#9745; Fungsi lain yang terkait tidak mengalami regresi atau kerusakan.</li>
+            <li>&#9745; Hak akses dan validasi data berjalan sesuai ketentuan.</li>
+            <li>&#9745; Data sebelum perubahan tetap aman dan konsisten; hasil migrasi diverifikasi bila ada.</li>
+            <li>&#9745; Tampilan dapat digunakan pada browser/perangkat yang disepakati.</li>
+        </ul>
+
+        <h2 class="section-title">VII. DOKUMEN DAN BUKTI PENDUKUNG</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 5%;">No.</th>
+                    <th style="width: 35%;">Dokumen / bukti</th>
+                    <th style="width: 22%;">Ada / tidak</th>
+                    <th style="width: 38%;">Keterangan / tautan / lampiran</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center;">1</td>
+                    <td>Dokumen kebutuhan / spesifikasi perubahan</td>
+                    <td style="text-align: center;">&#9745; Ada &nbsp; &#9744; Tidak</td>
+                    <td>Berita Acara Perubahan Sistem Web &amp; <code>README.md</code></td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">2</td>
+                    <td>Screenshot kondisi BEFORE</td>
+                    <td style="text-align: center;">&#9745; Ada &nbsp; &#9744; Tidak</td>
+                    <td>Screenshot terminal Git &amp; struktur awal repositori</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">3</td>
+                    <td>Mockup / screenshot kondisi AFTER</td>
+                    <td style="text-align: center;">&#9745; Ada &nbsp; &#9744; Tidak</td>
+                    <td>Tampilan halaman <code>index.php</code> &amp; skrip <code>migration/inventory_barang.sql</code></td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">4</td>
+                    <td>Diagram alur / ERD / API (jika relevan)</td>
+                    <td style="text-align: center;">&#9744; Ada &nbsp; &#9745; Tidak</td>
+                    <td>Skema tabel tercantum langsung pada DDL <code>inventory_barang.sql</code></td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">5</td>
+                    <td>Test case dan hasil pengujian</td>
+                    <td style="text-align: center;">&#9745; Ada &nbsp; &#9744; Tidak</td>
+                    <td>Verifikasi query <code>SELECT * FROM inventory_barang</code> &amp; render HTML</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">6</td>
+                    <td>Catatan backup dan rencana rollback</td>
+                    <td style="text-align: center;">&#9745; Ada &nbsp; &#9744; Tidak</td>
+                    <td>Riwayat commit Git pada <code>github.com/Oliviaaldisa2/Collaborative_database</code></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-title">VIII. KEPUTUSAN DAN KETENTUAN SERAH TERIMA</h2>
+        <ol class="ketentuan">
+            <li>Tim Perumus menyerahkan uraian kebutuhan, perubahan BEFORE/AFTER, ruang lingkup, dan kriteria penerimaan sebagaimana tercantum dalam berita acara ini.</li>
+            <li>Tim Pengembang/Pelaksana menerima dokumen perubahan sebagai dasar analisis teknis, estimasi, pengembangan, pengujian, dan implementasi.</li>
+            <li>Perubahan di luar ruang lingkup atau yang berdampak material pada waktu, biaya, keamanan, maupun data harus diklarifikasi dan memperoleh persetujuan tertulis sebelum dikerjakan.</li>
+            <li>Berita acara ini merupakan dokumen serah terima kebutuhan/perubahan, bukan bukti bahwa perubahan telah selesai diterapkan. Penyelesaian dan penerimaan hasil implementasi dituangkan dalam berita acara atau dokumen UAT tersendiri.</li>
+            <li>Pelaksanaan ke sistem produksi dilakukan setelah persetujuan pejabat/PIC berwenang, backup yang diperlukan, rencana rollback, dan hasil pengujian dinyatakan memadai.</li>
+        </ol>
+
+        <h2 class="section-title">IX. CATATAN / KEPUTUSAN TAMBAHAN</h2>
+        <p>
+            File aplikasi web (<code>koneksi.php</code> dan <code>index.php</code>) wajib ditempatkan di dalam direktori
+            <em>document root</em> server lokal (<code>htdocs</code> pada XAMPP atau <code>www</code> pada Laragon) agar dapat
+            diakses melalui <code>http://localhost/...</code> tanpa galat <em>404 Not Found</em>. Setiap penambahan tabel atau
+            perubahan kolom di masa mendatang wajib didokumentasikan dalam file <code>.sql</code> di folder <code>migration/</code>
+            dan diunggah ke repositori GitHub sebelum diinformasikan ke anggota tim.
+        </p>
+
+        <p style="margin-top: 16px;">
+            Demikian berita acara ini dibuat dengan sebenarnya untuk digunakan sebagaimana mestinya.
+        </p>
+
+        <table class="ttd-table">
+            <tr>
+                <td>
+                    <strong>PIHAK PERTAMA</strong><br>
+                    <strong>TIM PERUMUS</strong>
+                    <div class="ttd-space"></div>
+                    Nama : ......................................................<br>
+                    Jabatan : Ketua / Perumus Kelompok 3<br>
+                    Tanda tangan : ............................................
+                </td>
+                <td>
+                    <strong>PIHAK KEDUA</strong><br>
+                    <strong>TIM PENGEMBANG/PELAKSANA</strong>
+                    <div class="ttd-space"></div>
+                    Nama : Olivia Aldisa<br>
+                    Jabatan : Tim Pengembang / Database &amp; Web<br>
+                    Tanda tangan : ............................................
+                </td>
+            </tr>
+        </table>
+
+        <p style="margin-top: 12px;"><strong>Mengetahui / Menyetujui (bila diperlukan):</strong></p>
+        <table class="ttd-table">
+            <tr>
+                <td>
+                    <strong>Pejabat Berwenang</strong>
+                    <div class="ttd-space"></div>
+                    Nama : ......................................................<br>
+                    Jabatan : Dosen Pengampu Mata Kuliah<br>
+                    Tanda tangan : ............................................
+                </td>
+                <td>
+                    <strong>Unit Terkait</strong>
+                    <div class="ttd-space"></div>
+                    Nama : ......................................................<br>
+                    Jabatan : Perwakilan Anggota Kelompok 3<br>
+                    Tanda tangan : ............................................
+                </td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>
