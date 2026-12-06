@@ -9,7 +9,7 @@ Repository ini berisi perancangan basis data, skrip *migration* terurut, *seed d
 Pengelolaan repository menerapkan tata kelola berbasis pembagian peran dan mandat kuasa agar perubahan struktur database terkontrol dan aman:
 
 | Anggota | Username GitHub | Peran & Kedudukan | Tanggung Jawab Utama |
-Olivia Aldista `Oliviaaldisa2` | **Database Admin / Maintainer*(Kontrol Utama & Penerima Kuasa) | Mengelola repository, menjaga proteksi branch `main`, melakukan *code review* pada setiap *Pull Request*, mengontrol eksekusi *migration* final, dan melakukan *merge* ke `main`. 
+Olivia Aldista `Oliviaaldisa2` | **Database Admin / Maintainer*(Kontrol Utama & Penerima Kuasa) | Mengelola repository, menjaga proteksi branch `main`, melakukan *code review* pada setiap *Pull Request*, mengontrol eksekusi *migration* final, dan melakukan *merge* ke `main`. |
 Marlinawati `marlinawatithvlina-ops` | *Schema & Migration Builder* *(Anggota Perumus & Pemberi Kuasa)* | Merancang ERD dan skema relasional, menyusun file *migration* terurut beserta *constraint* (PK, FK, `UNIQUE`, `CHECK`), serta menyiapkan skrip *rollback*. |
 Nabila Fadillah`Nabilacantik920` | Data, Query & Quality Tester* *(Anggota Perumus & Pemberi Kuasa)* | Menyusun *seed data* awal, membuat dan menguji *query* laporan stok/transaksi, menguji validasi integritas data, serta melengkapi dokumentasi panduan setup. |
 
